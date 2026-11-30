@@ -12,7 +12,7 @@
 # (.github/dependabot.yml); the nightly scan reports known vulnerabilities in the built image.
 
 # ---------------------------------------------------------------------------------------
-FROM node:24-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS build
+FROM node:24-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS build
 
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0 \
     CI=true
@@ -39,7 +39,7 @@ COPY packages/database packages/database
 COPY services/vault services/vault
 
 # ---------------------------------------------------------------------------------------
-FROM node:24-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS runtime
+FROM node:24-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS runtime
 
 # The Node base image bundles npm, corepack and yarn; this container runs `node` directly.
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
