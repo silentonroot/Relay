@@ -25,7 +25,7 @@
     "fastify": "^5.12.8",
     "@fastify/cookie": "^11.1.5",
     "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/rate-limit": "^11.3.0",
     "@fastify/swagger": "^9.9.3",
     "fastify-type-provider-zod": "^7.0.0",
     "tsx": "^4.23.15",
